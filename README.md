@@ -1,0 +1,3 @@
+A command-line application that fetches and displays a GitHub user's recent public activity (pushes, issues, pull requests, stars, and more) directly in the terminal. Given a GitHub username, it calls the GitHub REST API, parses the returned events, and prints a readable summary. It's a learning project for practicing Python fundamentals: working with the standard library, HTTP requests, JSON parsing, error handling, testing, and debugging.
+
+**Project URL:** <PASTE_PROJECT_URL_HERE>
